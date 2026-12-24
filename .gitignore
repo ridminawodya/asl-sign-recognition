@@ -1,0 +1,4 @@
+data/
+*.task
+__pycache__/
+.venv/
